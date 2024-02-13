@@ -33,7 +33,7 @@ questions are some examples:
 - Architectural decisions record.
 - Originality and aesthetics of UI.
 - Automatization of deployment.
-- Being able to monitor de application.
+- Being able to monitor the application.
 
 ## Optional features
 
