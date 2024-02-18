@@ -12,9 +12,9 @@
 
 # Decisions
 
-- Part 5 of documentation will be developed by: Diego, Anna, Didier and Iyan. 
-- Part 6 of documentation will be developed by: Carlos, Raul and Mateo.
-- This documentation must be deliver for Monday-Tuesday. So later the whole team
+- Part 5 of documentation will be developed by: Diego, Anna, Didier and Iyán. 
+- Part 6 of documentation will be developed by: Carlos, Raúl and Mateo.
+- This documentation must be delivered for Monday-Tuesday. So later the whole team
   in another meeting will review everything before delivering the first documentation
   version.
 
