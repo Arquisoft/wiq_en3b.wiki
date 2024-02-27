@@ -5,7 +5,7 @@
 The whole Wiq Team except [Didier](https://github.com/didierrc)
 
 # Introduction 🫡
-Today, we deployed the application for the first time. After reviewing the pull requests from the previous week, we didn't have much time left to decide the final part of the documentation. ???
+Today, we deployed the application for the first time on an Azure Virtual Machine using Docker. After reviewing and merging the pull requests from the previous week, we didn't have much time left to talk about the missing parts of the documentation.
 
 # Agreements 🤝
 
