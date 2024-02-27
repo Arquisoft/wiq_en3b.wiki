@@ -1,19 +1,27 @@
-01/02/2024
+# Date 📅
+01/02/2024 12:00
 
-# Participants
-Whole team participated
+# Participants 👩‍💻👨‍💻
+The whole Wiq Team.
 
-# Agreement
+# Introduction 🫡
+This is the team's first approach to the Project and all its
+requirements. In this meeting different techonologies are bring to the 
+table to plan provisionally the Project Stack to be used. Also, this is
+meeting help to know each other in the team and to assign the first 
+tasks to work on.
 
-## Technologies
-* React (provisional)
-* MongoDB (provisional)
-* ExpressJS.js (provisional)
-The technologies were chosen because they are used in the example
-so we can take a look at how to use them and also because all of
-them seem useful because they are used a lot nowadays.
+# Agreements 🤝
 
-## Decisions
+- React (provisional)
+- ExpressJS (provisional)
+- MongoDB (provisional)
+
+The technologies above were chosen because they are used in the 
+example project so we can take a look at how to use them and also, 
+because all of them seem useful because they are used a lot nowadays.
+
+# Decisions 🛠️
 - Create a kanban in GitHub
 - Research about Wikidata -> Raul & Anna
 - Research technologies for client side -> Didier and Mateo
