@@ -14,7 +14,19 @@ possible solutions to it. Also, previous part of the documentation were reviewed
 
 - Sketch of General Overview of Architecture.
 - Sketches of Different Runtime Views.
----- IMAGES TBD ----
+
+## Sketches
+
+![General Overview](https://github.com/Arquisoft/wiq_en3b/blob/master/docs/meeting_sketches/Meet4_01.png)
+
+![Login Runtime](https://github.com/Arquisoft/wiq_en3b/blob/master/docs/meeting_sketches/Meet4_02.png)
+
+![Question Generation](https://github.com/Arquisoft/wiq_en3b/blob/master/docs/meeting_sketches/Meet4_03.png)
+
+![General Overview - Updated](https://github.com/Arquisoft/wiq_en3b/blob/master/docs/meeting_sketches/Meet4_04.png)
+
+![Question Sequence Diagram](https://github.com/Arquisoft/wiq_en3b/blob/master/docs/meeting_sketches/Meet4_05.png)
+
 
 # Agreements 🤝
 Split the documentation of part 5 and 6 in small teams.
