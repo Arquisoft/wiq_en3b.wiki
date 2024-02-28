@@ -13,7 +13,13 @@ In this meeting we discussed about the schemas of the documents and the collecti
 - Decided the Schema of the Template Database and how to store the templates of the questions.
 - Decided the Schema of the User Database that stores apart from User credentials, the history or "statistics" of the User.
 - Decided the changes that must be done in the documentation.
-- Decided the interface between the Gateway and the Frontend. In this part, we discussed about the interface to generate the questions and to indicate the User Service about the statistics of the User and the format of the response that will be consumed by the Frontend. 
+- Decided the interface between the Gateway and the Frontend. In this part, we discussed about the interface to generate the questions and to indicate the User Service about the statistics of the User and the format of the response that will be consumed by the Frontend.
+
+## Sketches
+
+![DocumentSchemas](https://github.com/Arquisoft/wiq_en3b/blob/master/docs/meeting_sketches/Meet6_01.jpg)
+
+![Endpoints](https://github.com/Arquisoft/wiq_en3b/blob/master/docs/meeting_sketches/Meet6_02.jpg)
 
 # Fixes 🛠️
 
