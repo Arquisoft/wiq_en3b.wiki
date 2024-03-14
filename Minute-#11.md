@@ -39,3 +39,4 @@ discuss the future of the project and things to be done for next week.
 - Prune branches no longer in use
 - Perform tests on QuestionService --> [Didier](https://github.com/didierrc), [Raúl](https://github.com/Raulms29)
 - Add endpoint for Leaderboard and tests --> [Iyan](https://github.com/IyanRobles)
+- Implement session handling with JWT --> [Carlos](https://github.com/carlosmndzg)
