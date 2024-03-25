@@ -12,11 +12,10 @@
 - [ ] A way to store templates instead of hardcoding
 - [ ] A cache for questions
 - [ ] A timeout system for queries that take a while
-- [ ] OpenAPI configuration
+- [X] OpenAPI configuration
 
 ## Others
 
-- [ ] Login with Google or Facebook
 - [ ] Deploy v2
 - [ ] Documentation v2 - Part9, and more stuff
 - [ ] Add Images for questions in webapp
