@@ -27,3 +27,4 @@ We need to merge the authentication, questions and profile frontend. Implement t
 - Start solving SonarCloud issues
 - Update Documentation
 - Start getting into Puppeteer
+- Make a cache for the questions
