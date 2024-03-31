@@ -12,8 +12,8 @@ We mainly checked all the advancements did during the holidays, talked about som
 [Mateo](https://github.com/Veneiro) made some enchancements on the home and autentication pages to make it look better and in consonance with the rest of the web
 ## Question translation 🌍
 [Carlos](https://github.com/carlosmndzg) managed to make the questions translate to english and spanish
-## Api documentation 📃
-[Didier](https://github.com/didierrc) worked on the documentation for our personal api's
+## Api documentation and Question Generation enhancements📃
+[Didier](https://github.com/didierrc) worked on the documentation for our personal API and added enhancements to our QuestionGeneration Service such as timeouts when querying wikidata and other fixes.
 ## Changes on the services 🔄️
 [Iyan](https://github.com/IyanRobles) made some changes on the service structure and handled some problems with sonarcloud
 ## Image Questions 🖼️
