@@ -10,7 +10,7 @@
 - [ ] Configuration of Application in the menu.
 - [X] More variety of questions
 - [ ] A way to store templates instead of hardcoding
-- [ ] A cache for questions
+- [X] A cache for questions
 - [X] A timeout system for queries that take a while
 - [X] OpenAPI configuration
 
