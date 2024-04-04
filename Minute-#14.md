@@ -5,10 +5,11 @@
 all team was present  
   
 ### During the meeting :
-Reviewing and handling mistakes from the frontend part 
+Reviewing tasks done from previous meeting and handling mistakes from the frontend part (done in lab class) 
 
 ### Tasks for the next week:
-- documentation enhance 
-- unitary tests for frontend 
-- e2e tests 
-- deploying
+- documentation enhance --> Didier, Iyan
+- unitary tests for frontend --> Mateo,Anna and Diego
+- e2e tests --> Carlos,Didier
+- deploying --> Raul
+- Fixing SonarCloud errors,coverage or correctness --> All
