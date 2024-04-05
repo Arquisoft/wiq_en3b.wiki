@@ -3,16 +3,19 @@
 - [X] Unitary Tests --> Good coverage
 - [ ] Acceptance tests (e2e) --> Configuration of Pupeeter, acceptance tests
 - [X] Change github actions to execute new tests on master (unitary, e2e).
+- [ ] Usability tests (color checkers, accessibility, and user testing)
+- [ ] Load tests with Gatling
 
 ## Functionality 
 - [X] Change UI: Landing page, login, register, menu, questions, Leaderboard, Statistics user, Button for i18n, ...
 - [X] Think about LLM for translation.
-- [ ] Configuration of Application in the menu.
+- [X] Configuration of Application in the menu.
 - [X] More variety of questions
 - [ ] A way to store templates instead of hardcoding
 - [X] A cache for questions
 - [X] A timeout system for queries that take a while
 - [X] OpenAPI configuration
+- [ ] Add possibility of selecting types of questions ?
 
 ## Others
 
@@ -22,3 +25,5 @@
 - [ ] Monitorization of system.
 - [X] Security of Accessing to different URLs
 - [ ] Https
+- [ ] Fix any SonarCloud issue
+- [ ] Keep alive Volumes so no data is lost
