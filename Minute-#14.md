@@ -1,15 +1,15 @@
-### Date      
+# Date 📅    
 04-04-2024
 
-### Participants
-all team was present  
+# Participants
+All the team was present.  
   
-### During the meeting :
-Reviewing tasks done from previous meeting and handling mistakes from the frontend part (done in lab class) 
+# Introduction ✏️
+Reviewing tasks done from previous meeting and handling mistakes from the frontend part (done in lab class).
 
-### Tasks for the next week:
-- documentation enhance --> Didier, Iyan
-- unitary tests for frontend --> Mateo,Anna and Diego
-- e2e tests --> Carlos,Didier
-- deploying --> Raul
+# Decisions 🛠️
+- documentation enhance --> [Didier](https://github.com/didierrc), [Iyan](https://github.com/IyanRobles)
+- unitary tests for frontend --> [Mateo](https://github.com/Veneiro), [Anna](https://github.com/krovostcora) and [Diego](https://github.com/Murias10).
+- e2e tests --> [Carlos](https://github.com/carlosmndzg), [Didier](https://github.com/didierrc)
+- deploying --> [Raúl](https://github.com/Raulms29)
 - Fixing SonarCloud errors,coverage or correctness --> All
