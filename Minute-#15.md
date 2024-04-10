@@ -10,6 +10,10 @@ fixing some of the issues in sonarcloud (code smells) and merging different test
 During the meeting we also fixed some issues with frontent and e2e tests.
 
 # Decisions 🛠️
-- Change the webapp port to 80
 - Have everything ready and deployed for the presentation (next day)
 - Check that the application works correctly and that the documentation is correctly deployed
+
+For the next weeks:
+- Change the webapp port to 80
+- Implement HTTPS
+- Limit the size of questions that can be generated
