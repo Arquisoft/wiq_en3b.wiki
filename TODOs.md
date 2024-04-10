@@ -1,10 +1,11 @@
 ## Tests
 
 - [X] Unitary Tests --> Good coverage
-- [ ] Acceptance tests (e2e) --> Configuration of Pupeeter, acceptance tests
+- [X] Acceptance tests (e2e) --> Configuration of Pupeeter, acceptance tests
 - [X] Change github actions to execute new tests on master (unitary, e2e).
 - [ ] Usability tests (color checkers, accessibility, and user testing)
 - [ ] Load tests with Gatling
+- [ ] Add more tests: Unitary, e2e, ...
 
 ## Functionality 
 - [X] Change UI: Landing page, login, register, menu, questions, Leaderboard, Statistics user, Button for i18n, ...
