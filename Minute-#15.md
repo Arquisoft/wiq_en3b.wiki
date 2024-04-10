@@ -17,3 +17,4 @@ For the next weeks:
 - Change the webapp port to 80
 - Implement HTTPS
 - Limit the size of questions that can be generated
+- Improve coverage in frontend
