@@ -7,16 +7,20 @@
 - [ ] Load tests with Gatling
 - [ ] Add more tests: Unitary, e2e, ...
 
-## Functionality 
+## Functionality
+
 - [X] Change UI: Landing page, login, register, menu, questions, Leaderboard, Statistics user, Button for i18n, ...
 - [X] Think about LLM for translation.
 - [X] Configuration of Application in the menu.
 - [X] More variety of questions
-- [ ] A way to store templates instead of hardcoding
 - [X] A cache for questions
 - [X] A timeout system for queries that take a while
 - [X] OpenAPI configuration
-- [ ] Add possibility of selecting types of questions ?
+- [ ] Add possibility of selecting types of questions.
+- [ ] Restringir número de preguntas solicitadas (1000) (1 000 000 stress test --> died)
+- [ ] Custom page game mode
+- [ ] Change language translation to work in more langs (fkin french!)
+- [ ] Order ranking system by any statistic
 
 ## Others
 
