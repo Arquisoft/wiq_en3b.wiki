@@ -7,7 +7,7 @@ All the team was present
 # Introduction ✏️
 The objective of this meeting was to have everything prepared for the presentation, 
 fixing some of the issues in sonarcloud (code smells) and merging different test branches.
-During the meeting we also fixed some issues with frontent tests.
+During the meeting we also fixed some issues with frontent and e2e tests.
 
 # Decisions 🛠️
 - Change the webapp port to 80
