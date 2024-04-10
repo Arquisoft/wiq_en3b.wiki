@@ -21,6 +21,7 @@
 - [ ] Custom page game mode
 - [ ] Change language translation to work in more langs (fkin french!)
 - [ ] Order ranking system by any statistic
+- [ ] See profile page from ranking
 
 ## Others
 
@@ -30,5 +31,5 @@
 - [X] Security of Accessing to different URLs
 - [X] Fix any SonarCloud issue
 - [ ] Monitorization of system.
-- [ ] Https.
+- [ ] Https (move to port 443).
 - [ ] Keep alive Volumes so no data is lost.
