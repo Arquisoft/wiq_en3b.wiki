@@ -18,3 +18,4 @@ For the next weeks:
 - Implement HTTPS
 - Limit the size of questions that can be generated
 - Improve coverage in frontend
+- Load and usability tests
