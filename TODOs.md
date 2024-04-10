@@ -20,11 +20,11 @@
 
 ## Others
 
-- [ ] Deploy v2
-- [ ] Documentation v2 - Part9, and more stuff
+- [X] Deploy v2
+- [X] Documentation v2 - Part9, and more stuff
 - [X] Add Images for questions in webapp
-- [ ] Monitorization of system.
 - [X] Security of Accessing to different URLs
-- [ ] Https
-- [ ] Fix any SonarCloud issue
-- [ ] Keep alive Volumes so no data is lost
+- [X] Fix any SonarCloud issue
+- [ ] Monitorization of system.
+- [ ] Https.
+- [ ] Keep alive Volumes so no data is lost.
