@@ -4,7 +4,7 @@
 - [X] Acceptance tests (e2e) --> Configuration of Pupeeter, acceptance tests
 - [X] Change github actions to execute new tests on master (unitary, e2e).
 - [ ] Usability tests (color checkers, accessibility, and user testing)
-- [ ] Load tests with Gatling
+- [X] Load tests with Gatling
 - [ ] Add more tests: Unitary, e2e, ...
 
 ## Functionality
@@ -17,11 +17,11 @@
 - [X] A timeout system for queries that take a while
 - [X] OpenAPI configuration
 - [ ] Add possibility of selecting types of questions.
-- [ ] Restringir número de preguntas solicitadas (1000) (1 000 000 stress test --> died)
-- [ ] Custom page game mode
-- [ ] Change language translation to work in more langs (fkin french!)
+- [X] Restringir número de preguntas solicitadas (1000) (1 000 000 stress test --> died)
+- [X] Custom page game mode
+- [X] Change language translation to work in more langs (fkin french!)
 - [ ] Order ranking system by any statistic
-- [ ] See profile page from ranking
+- [X] See profile page from ranking
 
 ## Others
 
