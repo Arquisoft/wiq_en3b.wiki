@@ -30,6 +30,6 @@
 - [X] Add Images for questions in webapp
 - [X] Security of Accessing to different URLs
 - [X] Fix any SonarCloud issue
-- [X] Monitorization of system.
+- [ ] Monitorization of system.
 - [X] Https (move to port 443).
 - [X] Keep alive Volumes so no data is lost --> Keeping the VM up just do the trick :).
