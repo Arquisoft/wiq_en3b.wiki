@@ -3,9 +3,9 @@
 - [X] Unitary Tests --> Good coverage
 - [X] Acceptance tests (e2e) --> Configuration of Pupeeter, acceptance tests
 - [X] Change github actions to execute new tests on master (unitary, e2e).
-- [ ] Usability tests (color checkers, accessibility, and user testing)
+- [X] Usability tests (color checkers, accessibility, and user testing)
 - [X] Load tests with Gatling
-- [ ] Add more tests: Unitary, e2e, ...
+- [X] Add more tests: Unitary, e2e, ...
 
 ## Functionality
 
@@ -16,11 +16,11 @@
 - [X] A cache for questions
 - [X] A timeout system for queries that take a while
 - [X] OpenAPI configuration
-- [ ] Add possibility of selecting types of questions.
+- [X] Add possibility of selecting types of questions.
 - [X] Restringir número de preguntas solicitadas (1000) (1 000 000 stress test --> died)
 - [X] Custom page game mode
 - [X] Change language translation to work in more langs (fkin french!)
-- [ ] Order ranking system by any statistic
+- [X] Order ranking system by any statistic (only on backend)
 - [X] See profile page from ranking
 
 ## Others
@@ -30,6 +30,6 @@
 - [X] Add Images for questions in webapp
 - [X] Security of Accessing to different URLs
 - [X] Fix any SonarCloud issue
-- [ ] Monitorization of system.
+- [X] Monitorization of system.
 - [X] Https (move to port 443).
 - [X] Keep alive Volumes so no data is lost --> Keeping the VM up just do the trick :).
