@@ -19,7 +19,7 @@
 - [X] Add possibility of selecting types of questions.
 - [X] Restringir número de preguntas solicitadas (1000) (1 000 000 stress test --> died)
 - [X] Custom page game mode
-- [X] Change language translation to work in more langs (fkin french!)
+- [X] Change language translation to work in more langs (issues with French)
 - [X] Order ranking system by any statistic (only on backend)
 - [X] See profile page from ranking
 
